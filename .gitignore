@@ -1,0 +1,11 @@
+﻿.venv/
+__pycache__/
+*.pyc
+datasets/
+runs/
+logs/
+models_weights/
+*.pt
+*.pth
+node_modules/
+.env

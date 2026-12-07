@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "HalalVerify AI",
+    "slug": "halal-verify-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "edu.fydp.halalverify",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F766E"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.INTERNET"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow HalalVerify AI to access your camera to scan food packaging and barcodes."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow HalalVerify AI to select product photos from your gallery."
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}

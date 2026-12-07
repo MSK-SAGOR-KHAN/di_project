@@ -1,0 +1,42 @@
+version: "3.9"
+
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: halalverify_redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: halalverify_backend
+    restart: unless-stopped
+    depends_on:
+      - redis
+    environment:
+      - REDIS_URL=redis://redis:6379/0
+      - SECRET_KEY=fydp-halal-verification-production-secret-2026
+    volumes:
+      - ./data:/app/data
+      - ./models_weights:/app/models_weights
+      - ./logs:/app/logs
+    ports:
+      - "8000:8000"
+
+  admin_dashboard:
+    image: node:20-alpine
+    container_name: halalverify_admin
+    working_dir: /app
+    restart: unless-stopped
+    depends_on:
+      - backend
+    environment:
+      - VITE_API_URL=http://localhost:8000/api/v1
+    volumes:
+      - ./admin_dashboard:/app
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0 --port 5173"
+    ports:
+      - "5173:5173"

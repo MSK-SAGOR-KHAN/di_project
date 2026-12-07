@@ -1,0 +1,11 @@
+﻿path: C:/halal-product-verification/data/yolo_dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: Product
+  1: Ingredient Area
+  2: Nutrition Table
+  3: Halal Logo
+  4: Barcode

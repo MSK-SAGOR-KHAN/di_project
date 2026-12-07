@@ -1,0 +1,75 @@
+ingredient,status,evidence,reference,source,confidence
+agar,Halal,Plant-based gelatin alternative extracted from red marine algae.,JAKIM MS 1500:2019,JAKIM / MUI,1.0
+alcohol,Haram,Intoxicating beverage ethanol (Khamr) added as an ingredient or flavoring base.,Al-Quran 5:90; Sahih Muslim 2003,MUI Fatwa No. 10/2018,0.98
+ascorbic acid,Halal,Vitamin C synthesized from D-glucose; completely Halal.,IFANCA / MUI,IFANCA / MUI,0.99
+bacon,Haram,Cured meat prepared from swine belly or back.,Al-Quran 2:173,IFANCA / SANHA,1.0
+beer,Haram,Brewed alcoholic malt beverage (Khamr).,Al-Quran 5:90,Quran / JAKIM,1.0
+blood plasma,Haram,Flowing animal blood protein used as binder; explicitly forbidden.,"Al-Quran 2:173, 5:3",OIC / SMIIC 1:2019,1.0
+carmine,Haram,Red pigment extracted from crushed female cochineal insects (Dactylopius coccus).,JAKIM Fatwa on Cochineal; Hanafi & Shafi'i rulings,JAKIM / SANHA,0.97
+citric acid,Halal,Organic acid produced via microbial fermentation of plant sugars.,JAKIM / MUI / IFANCA,JAKIM / IFANCA,0.99
+cochineal,Haram,Insect-derived crimson colorant prohibited by major Halal authorities.,JAKIM MS 1500; SANHA Additive Guide,JAKIM / SANHA,0.97
+cocoa powder,Halal,Roasted and ground Theobroma cacao solids; plant origin.,JAKIM / MUI,JAKIM / MUI,0.99
+corn starch,Halal,Carbohydrate extracted from maize endosperm; 100% plant-derived.,IFANCA / JAKIM,IFANCA / JAKIM,0.99
+e100,Halal,Curcumin natural yellow pigment isolated from turmeric root.,JAKIM / IFANCA,JAKIM / IFANCA,0.99
+e120,Haram,Cochineal / Carminic acid extracted from scale insects.,JAKIM E-Code Standard; SANHA,JAKIM / SANHA,0.97
+e160a,Halal,Beta-carotene provitamin pigment from carrots/algae.,JAKIM / IFANCA,JAKIM / IFANCA,0.98
+e202,Halal,Potassium sorbate antimicrobial food preservative.,JAKIM / IFANCA,JAKIM / IFANCA,0.98
+e211,Halal,Sodium benzoate food preservative.,JAKIM / IFANCA,JAKIM / IFANCA,0.98
+e300,Halal,Ascorbic acid antioxidant; synthetic/plant-glucose origin.,JAKIM / IFANCA,JAKIM / IFANCA,0.99
+e322,Halal,Lecithin emulsifier predominantly sourced from soy or sunflower seeds.,IFANCA / JAKIM E-Code Guide,IFANCA / JAKIM,0.95
+e330,Halal,Citric acid acidity regulator; Halal plant/microbial fermentation product.,JAKIM E-Code Compendium,JAKIM,0.99
+e406,Halal,Agar seaweed hydrocolloid; 100% marine plant origin.,JAKIM / MUI,JAKIM / MUI,1.0
+e412,Halal,Guar gum plant-seed thickener.,IFANCA / JAKIM,IFANCA / JAKIM,0.99
+e415,Halal,Xanthan gum stabilizer; Halal microbial carbohydrate fermentation.,JAKIM / MUI,JAKIM / MUI,0.98
+e422,Mushbooh,"Glycerol / Glycerin; Halal if derived from palm/soy oil, Haram if derived from porcine/non-zabiha tallow.",JAKIM / IFANCA,JAKIM / IFANCA,0.9
+e440,Halal,Plant-derived fruit pectin gelling agent.,JAKIM / IFANCA,JAKIM / IFANCA,0.99
+e441,Mushbooh,Gelatin additive; status depends on whether source is porcine (Haram) or Halal-slaughtered bovine/fish.,JAKIM / IFANCA E-Code List,JAKIM / IFANCA,0.95
+e471,Mushbooh,Mono- and diglycerides of fatty acids; can be plant-derived (Halal) or animal-derived (Haram if porcine/non-zabiha).,IFANCA Emulsifier Standard; MUI LPPOM,IFANCA / MUI,0.92
+e472e,Mushbooh,DATEM emulsifier derived from fatty acids and glycerol; source may be plant or animal fat.,MUI LPPOM Additive List,MUI,0.9
+e500,Halal,Sodium carbonates mineral raising agent.,IFANCA / JAKIM,IFANCA / JAKIM,1.0
+e542,Haram,Edible bone phosphate typically sourced from non-Halal or porcine animal bones.,IFANCA Additive Compendium,IFANCA,0.94
+e627,Mushbooh,"Disodium guanylate; yeast-derived is Halal, animal-tissue derived is questionable.",MUI LPPOM,MUI,0.9
+e631,Mushbooh,Disodium inosinate flavor enhancer; produced via bacterial fermentation (Halal) or meat/fish extract.,JAKIM / MUI Flavor Enhancer Ruling,JAKIM / MUI,0.91
+e904,Mushbooh,Shellac glazing agent secreted by lac insects; scholarly difference between Maliki/Hanafi/Shafi'i schools.,JAKIM / SANHA Glazing Rulings,JAKIM / SANHA,0.88
+e920,Haram,L-Cysteine amino acid commonly extracted from human hair or hog bristles unless certified synthetic/plant.,MUI LPPOM; IFANCA Bakery Guide,MUI / IFANCA,0.92
+ethanol,Haram,Ethyl alcohol derived from fermentation industries for intoxicants.,Al-Quran 5:90; JAKIM Alcohol Ruling,JAKIM / MUI,0.96
+gelatin,Mushbooh,"Collagen hydrolysate from bovine, porcine, or fish skin/bones; Halal only if certified Zabiha bovine or marine.",JAKIM MS 1500:2019; MUI Fatwa,JAKIM / MUI,0.95
+gelatine,Mushbooh,Animal-derived gelling agent requiring Halal slaughter verification of source animal.,IFANCA Gelatin Guidelines,IFANCA,0.95
+glycerin,Mushbooh,Humectant polyol obtained from either vegetable triglycerides or animal fats.,IFANCA / SANHA,IFANCA / SANHA,0.9
+guar gum,Halal,Galactomannan polysaccharide milled from guar beans (Cyamopsis tetragonoloba).,IFANCA / JAKIM,IFANCA / JAKIM,0.99
+ham,Haram,Preserved pork leg cut; prohibited porcine derivative.,Al-Quran 2:173,IFANCA / JAKIM,1.0
+honey,Halal,Natural nectar produced by honeybees; explicitly praised as healing.,Al-Quran 16:69,Quran / Universal Fiqh,1.0
+l-cysteine,Haram,Dough conditioner frequently derived from human hair or porcine keratin.,MUI LPPOM; SANHA,MUI / SANHA,0.92
+lard,Haram,Rendered pig fat (porcine adipose tissue); strictly Haram.,Al-Quran 2:173; JAKIM MS 1500:2019,JAKIM / MUI,1.0
+milk,Halal,Pure dairy milk from permissible cattle/livestock.,Al-Quran 16:66,Quran / Universal Fiqh,1.0
+milk powder,Halal,Dehydrated bovine milk solids.,Al-Quran 16:66; BSTI,JAKIM / BSTI,0.99
+mono- and diglycerides,Mushbooh,Emulsifier synthesized from vegetable oils or animal fats; requires supplier source verification.,IFANCA / SANHA,IFANCA / SANHA,0.92
+natural flavors,Mushbooh,Umbrella flavoring term that may contain animal derivatives or ethanol carriers.,IFANCA / SANHA,IFANCA / SANHA,0.87
+olive oil,Halal,Blessed botanical oil pressed from Olea europaea fruit.,Al-Quran 24:35,Quran / Universal Fiqh,1.0
+palm oil,Halal,Vegetable oil pressed from Elaeis guineensis fruit mesocarp.,JAKIM MS 1500:2019,JAKIM / MUI,0.99
+pectin,Halal,Structural heteropolysaccharide extracted from citrus peels and apples.,JAKIM / IFANCA,JAKIM / IFANCA,0.99
+pepsin,Mushbooh,Digestive protease enzyme frequently isolated from porcine stomach mucosa.,IFANCA Enzyme Standard,IFANCA,0.94
+porcine,Haram,"Any tissue, enzyme, collagen, or extract originating from pigs.",Al-Quran 2:173; OIC/SMIIC 1:2019,OIC / SMIIC,1.0
+pork,Haram,Swine meat and porcine derivatives are explicitly prohibited in Islam.,"Al-Quran 2:173, 5:3, 6:145",Quran / JAKIM MS 1500,1.0
+potassium sorbate,Halal,Synthetic potassium salt of sorbic acid preservative.,IFANCA / MUI,IFANCA / MUI,0.98
+rennet,Mushbooh,"Cheese-coagulating enzyme complex; microbial/plant rennet is Halal, calf rennet requires Zabiha slaughter.",OIC/SMIIC 1:2019; IFANCA Dairy Guide,OIC / IFANCA,0.93
+rice flour,Halal,Ground Oryza sativa grain; pure botanical ingredient.,Al-Quran 2:168,JAKIM / BSTI,1.0
+rum,Haram,Distilled alcoholic spirit often used in confectionery flavorings.,Al-Quran 5:90,SANHA / MUI,1.0
+salt,Halal,Sodium chloride mineral; naturally Halal.,Universal Fiqh Principle (Al-Asl fil-Ashya al-Ibahah),JAKIM / IFANCA,1.0
+shortening,Mushbooh,"Solid baking fat; Halal if 100% vegetable oil, Haram if blended with lard or non-zabiha tallow.",JAKIM Bakery Guidelines,JAKIM,0.89
+sodium benzoate,Halal,Synthetic preservative salt of benzoic acid.,IFANCA / BSTI,IFANCA / BSTI,0.98
+sodium bicarbonate,Halal,Inorganic mineral leavening agent (baking soda).,JAKIM / BSTI,JAKIM / BSTI,1.0
+soy lecithin,Halal,Phospholipid emulsifier extracted exclusively from soybeans.,IFANCA / SANHA,IFANCA / SANHA,0.98
+soybean oil,Halal,Refined vegetable oil extracted from Glycine max seeds.,IFANCA / BSTI,IFANCA / BSTI,0.99
+sugar,Halal,Sucrose refined from sugarcane or sugar beet; plant-based and Halal.,JAKIM MS 1500:2019,JAKIM / BSTI,0.99
+sunflower oil,Halal,Plant seed oil pressed from Helianthus annuus.,IFANCA / JAKIM,IFANCA / JAKIM,0.99
+tallow,Mushbooh,Rendered beef or mutton fat; Halal only if sourced from Zabiha-slaughtered animals.,OIC/SMIIC 1:2019,OIC / SMIIC,0.94
+turmeric,Halal,Curcuma longa rhizome spice; pure plant origin.,BSTI / JAKIM,BSTI / JAKIM,1.0
+vanilla extract,Mushbooh,Natural vanilla bean extract often uses 35% ethyl alcohol as extraction solvent.,MUI Fatwa on Flavor Extracts; IFANCA,MUI / IFANCA,0.89
+water,Halal,Pure natural water is intrinsically pure (Tahir) and Halal.,Al-Quran 25:48,Quran / Universal Fiqh,1.0
+wheat flour,Halal,Milled Triticum aestivum grain; pure plant origin.,Al-Quran 2:168; BSTI BDS,JAKIM / BSTI,1.0
+whey,Mushbooh,Dairy byproduct of cheesemaking; depends on type of rennet enzyme used during coagulation.,IFANCA Dairy Standard,IFANCA,0.88
+whey powder,Mushbooh,Spray-dried cheese whey; requires microbial or Halal-certified rennet verification.,IFANCA / SANHA,IFANCA / SANHA,0.88
+wine,Haram,Fermented alcoholic grape beverage; strictly prohibited.,Al-Quran 5:90,Quran / IFANCA,1.0
+xanthan gum,Halal,Polysaccharide thickener fermented by Xanthomonas campestris on plant glucose.,MUI / IFANCA,MUI / IFANCA,0.98
+yeast,Halal,Saccharomyces cerevisiae baking microorganism; Halal.,IFANCA / JAKIM,IFANCA / JAKIM,0.99
